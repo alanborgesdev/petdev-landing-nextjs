@@ -4,7 +4,7 @@
 
 > Landing page moderna e responsiva para um Pet Shop, desenvolvida com Next.js e Tailwind CSS. O projeto demonstra o uso de componentes reutilizáveis, animações e carrosséis interativos para criar uma experiência de usuário envolvente.
 
-### 🔗 [Acesse a Demo Ao Vivo](https://petdev-landing-nextjs.vercel.app/)
+### 🔗 [Acesse a Demo Ao Vivo](https://alanborgesdev-petdev.vercel.app)
 
 ---
 
@@ -35,7 +35,6 @@
 
 ```bash
 # 1. Clone o repositório
-# Substitua pela URL do seu repositório
 git clone https://github.com/alanborgesdev/petdev-landing-nextjs
 
 # 2. Navegue até o diretório do projeto
@@ -60,7 +59,7 @@ Durante o desenvolvimento deste projeto, enfrentei alguns desafios interessantes
 
 ---
 
-### 👤 Autor  
+### 👤 Autor
 
 Este projeto foi desenvolvido por **[Alan Borges](https://github.com/alanborgesdev)**
 
