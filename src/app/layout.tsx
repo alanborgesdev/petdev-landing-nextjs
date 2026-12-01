@@ -14,8 +14,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Pet Shop Dev",
-    description: "Landing page fictícia de um pet shop feita com Next.js.",
+    title: "Pet Shop Dev | Landing page para pet shop",
+    description:
+        "Landing page fictícia de um pet shop, com serviços, depoimentos e contato pelo WhatsApp, feita com Next.js.",
+    openGraph: {
+        title: "Pet Shop Dev",
+        description: "Landing page fictícia de um pet shop feita com Next.js.",
+        type: "website",
+        locale: "pt_BR",
+    },
 };
 
 export default function RootLayout({
