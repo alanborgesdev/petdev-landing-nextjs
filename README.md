@@ -15,6 +15,7 @@
 - **Carrosséis Interativos:** Carrosséis para "Serviços" e "Depoimentos" construídos com Embla Carousel, com navegação por botões e navegação por toque.
 - **Componentização com React:** Estrutura organizada em componentes reutilizáveis para cada seção da página (Hero, Sobre, Serviços, etc.), seguindo as melhores práticas do React.
 - **Otimização de Fontes e Imagens:** Uso de next/font (com a fonte Geist) e next/image para garantir a melhor performance e carregamento rápido.
+- **SEO básico:** metadados (título, descrição e Open Graph) com a Metadata API do Next.js e idioma `pt-BR` no HTML.
 - **Contato Rápido:** Botões de "Fale no WhatsApp" com links pré-formatados que facilitam o contato do cliente diretamente do site.
 
 ---
